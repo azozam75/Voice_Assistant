@@ -51,11 +51,11 @@ Put your recording in the project folder and set `AUDIO_FILE` at the top of the 
 ## Running it
 
 ```powershell
-python voice_assistant_free.py
+python voice_assistant.py
 ```
 
 You'll see the transcript and the assistant's reply printed in the terminal, and `reply.mp3` will appear in the project folder.
-
+<img width="2550" height="1372" alt="Screenshot 2026-07-24 144926" src="https://github.com/user-attachments/assets/fd8ac8bd-9286-4587-9d13-c29adfd747c0" />
 ## Configuration
 
 Both options live at the top of the script:
