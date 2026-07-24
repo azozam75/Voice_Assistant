@@ -71,9 +71,3 @@ Both options live at the top of the script:
 | `Could not find 'input.mp3'` | Filename mismatch, or running from a different folder | Check `AUDIO_FILE` matches the actual file name |
 | `429 Rate limit` | Free tier allows ~30 requests/minute | Wait a minute and try again |
 
-## Possible next steps
-
-- Record from the microphone directly instead of reading a file
-- Play `reply.mp3` automatically when it's generated
-- Keep conversation history so the assistant remembers earlier turns
-- Go fully offline using `faster-whisper` and [Ollama](https://ollama.com) — unlimited and free forever, but requires several GB of model downloads and runs slowly without a GPU
